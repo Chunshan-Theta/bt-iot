@@ -1,0 +1,84 @@
+# Git ignore file for ESP-32 project
+
+# Arduino build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio/
+.piosconsole.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backups
+*.bak
+*.backup
+*~
+
+# Dependencies
+node_modules/
+lib/
+
+# Serial monitor logs
+*.log
+
+# Temporary files
+*.tmp
+.temp/
+
+# Arduino IDE
+.arduino*
+*.ino.cpp
+*.ino.d
+*.ino.o
+
+# Build output
+bin/
+obj/
+dist/
+
+# User-specific files
+.env.local
+.env.*.local
+secrets.h
+
+# Large files
+*.bin
+*.hex
+*.elf
+
+# Test coverage
+coverage/
+*.lcov
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class

@@ -1,0 +1,43 @@
+{
+  "name": "Re:listen ESP-32 Sensor Module",
+  "version": "1.0.0",
+  "description": "感應器回饋模組 - ESP-32 based RFID/BLE/Audio controller",
+  "keywords": [
+    "esp32",
+    "bluetooth",
+    "ble",
+    "rfid",
+    "audio",
+    "dfplayer",
+    "rc522"
+  ],
+  "homepage": "https://github.com/thetawang/bt-iot",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thetawang/bt-iot.git"
+  },
+  "license": "MIT",
+  "platforms": [
+    "espressif32"
+  ],
+  "frameworks": [
+    "arduino"
+  ],
+  "dependencies": [
+    {
+      "name": "MFRC522",
+      "version": "^1.4.10",
+      "note": "RFID 模組驅動"
+    },
+    {
+      "name": "ArduinoJson",
+      "version": "^6.21.0",
+      "note": "JSON 解析"
+    },
+    {
+      "name": "esp32",
+      "version": ">=2.0.0",
+      "note": "ESP-32 核心庫"
+    }
+  ]
+}
